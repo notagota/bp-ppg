@@ -1,0 +1,5 @@
+tensorflow>=2.13,<2.16
+numpy
+scipy
+h5py
+wfdb
